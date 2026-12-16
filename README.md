@@ -1,4 +1,4 @@
-# 🔐 WhisperLog
+# WhisperLog
 
 **Encrypted by Default. Invisible by Design.**
 
@@ -10,15 +10,15 @@ WhisperLog is a modern, secure real-time messaging application with end-to-end e
 
 ---
 
-## ✨ Features
+## Features
 
-### 🔒 Security & Privacy
+### Security & Privacy
 - **End-to-End Encryption**: AES-256-CBC encryption for all messages
 - **Secure Authentication**: JWT-based auth with bcrypt password hashing
 - **Privacy First**: Messages encrypted before storage
 - **Session Management**: Secure cookie-based sessions
 
-### 💬 Messaging
+### Messaging
 - **Real-Time Chat**: Instant messaging with Socket.IO
 - **Typing Indicators**: See when someone is typing
 - **Message Status**: Sent, delivered, read receipts
@@ -29,24 +29,24 @@ WhisperLog is a modern, secure real-time messaging application with end-to-end e
   - GIF Picker with search
   - Voice Messages
 
-### 👥 Social Features
+### Social Features
 - **Friend System**: Send and accept friend requests
 - **User Profiles**: Customizable profiles with bio, hobbies, preferences
 - **Online Status**: Real-time presence tracking
 - **Last Seen**: Timestamp of last activity
 - **Search Users**: Find and connect with new friends
 
-### 📞 Communication
+### Communication
 - **Video Calling**: WebRTC-based video calls
 - **Voice Messages**: Record and send audio
 - **Group Features**: Ready for group chat implementation
 
-### 🌐 Storage Options
+### Storage Options
 - **Cloudinary Integration**: Fast CDN-based media storage
 - **IPFS Support**: Decentralized, permanent file storage
 - **Dual Mode**: Users can choose between Cloudinary and IPFS
 
-### 🎨 User Experience
+### User Experience
 - **Modern UI**: Beautiful, responsive design
 - **Dark/Light Themes**: Theme switching support
 - **Animations**: Smooth transitions with Framer Motion & GSAP
@@ -55,7 +55,7 @@ WhisperLog is a modern, secure real-time messaging application with end-to-end e
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 ### Backend
 - **Runtime**: Node.js (ES6 Modules)
@@ -78,7 +78,7 @@ WhisperLog is a modern, secure real-time messaging application with end-to-end e
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 - Node.js >= 16.0.0
@@ -90,7 +90,7 @@ WhisperLog is a modern, secure real-time messaging application with end-to-end e
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/WhisperLog.git
+git clone https://github.com/adi2687/WhisperLog.git
 cd WhisperLog/backend
 ```
 
@@ -187,7 +187,7 @@ ipfs daemon
 
 ---
 
-## 📖 Usage
+## Usage
 
 ### Creating an Account
 1. Navigate to `/auth`
@@ -221,7 +221,7 @@ ipfs daemon
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 WhisperLog/
@@ -277,7 +277,7 @@ WhisperLog/
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Authentication
 - `POST /auth/register` - Register new user
@@ -309,9 +309,9 @@ WhisperLog/
 
 ---
 
-## 🎯 What Can Be Added
+## What Can Be Added
 
-### 🚀 High Priority Features
+### High Priority Features
 
 #### 1. **Group Chats**
 - Create and manage group conversations
@@ -352,7 +352,7 @@ WhisperLog/
 - **Story Reactions**: React to friends' stories
 - **Story Privacy**: Control who sees your stories
 
-### 🎨 UI/UX Enhancements
+### UI/UX Enhancements
 
 #### 6. **Customization**
 - **Custom Themes**: User-created color schemes
@@ -369,7 +369,7 @@ WhisperLog/
 - **Contact Sharing**: Share contact cards
 - **File Preview**: Preview documents in-app
 
-### 📱 Mobile & Desktop
+### Mobile & Desktop
 
 #### 8. **Native Apps**
 - **React Native App**: iOS and Android apps
@@ -377,7 +377,7 @@ WhisperLog/
 - **Progressive Web App (PWA)**: Installable web app
 - **Push Notifications**: Native mobile notifications
 
-### 🤖 AI & Automation
+### AI & Automation
 
 #### 9. **AI Features**
 - **Smart Reply**: AI-suggested quick replies
@@ -393,7 +393,7 @@ WhisperLog/
 - **Smart Compose**: Auto-complete sentences
 - **Message Summarization**: Summarize long chats
 
-### 🔗 Integrations
+### Integrations
 
 #### 11. **Third-Party Integrations**
 - **Calendar Integration**: Schedule meetings
@@ -403,7 +403,7 @@ WhisperLog/
 - **Social Media**: Share to other platforms
 - **Email Integration**: Email notifications
 
-### 📊 Analytics & Insights
+### Analytics & Insights
 
 #### 12. **User Analytics**
 - **Chat Statistics**: Message count, media shared
@@ -412,7 +412,7 @@ WhisperLog/
 - **Response Time**: Average response metrics
 - **Most Contacted**: Frequently messaged friends
 
-### 🛡️ Moderation & Safety
+### Moderation & Safety
 
 #### 13. **Safety Features**
 - **Block Users**: Block and report users
@@ -422,7 +422,7 @@ WhisperLog/
 - **Content Filtering**: Filter offensive content
 - **Parental Controls**: Restrict features for minors
 
-### 🌐 Advanced Features
+### Advanced Features
 
 #### 14. **Blockchain Integration**
 - **NFT Profile Pictures**: Use NFTs as avatars
@@ -444,7 +444,7 @@ WhisperLog/
 - **Voice Commands**: Control with voice
 - **Dyslexia-Friendly Font**: Reading assistance
 
-### 🔧 Developer Features
+### Developer Features
 
 #### 17. **API & Webhooks**
 - **Public API**: Allow third-party integrations
@@ -460,7 +460,7 @@ WhisperLog/
 - **CI/CD Pipeline**: Automated deployment
 - **Error Tracking**: Sentry integration
 
-### 📈 Business Features
+### Business Features
 
 #### 19. **Monetization**
 - **Premium Subscription**: Ad-free, extra features
@@ -478,7 +478,7 @@ WhisperLog/
 
 ---
 
-## 🐛 Known Issues
+## Known Issues
 
 - IPFS requires manual daemon start
 - OAuth implementation incomplete
@@ -488,7 +488,7 @@ WhisperLog/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -507,19 +507,19 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👨‍💻 Authors
+## Authors
 
-- **Your Name** - *Initial work* - [YourGitHub](https://github.com/yourusername)
+- **Your Name** - *Initial work* - [YourGitHub](https://github.com/adi2687)
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Socket.IO for real-time communication
 - Cloudinary for media storage
@@ -529,7 +529,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📧 Contact
+## Contact
 
 For questions or support, reach out:
 - Email: support@whisperlog.com
@@ -538,10 +538,10 @@ For questions or support, reach out:
 
 ---
 
-## 🌟 Star History
+## Star History
 
-If you find this project useful, please consider giving it a star ⭐
+If you find this project useful, please consider giving it a star
 
 ---
 
-**Made with ❤️ by the WhisperLog Team**
+**Made with  by the WhisperLog Team**
